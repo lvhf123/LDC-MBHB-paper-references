@@ -30,15 +30,25 @@ bib/additional_refs_SBI_MBHB.bib             # BibTeX for references missing fro
 
 The full annotated index (year, authors, title, arXiv link for every paper) is in [`reference/README.md`](reference/README.md).
 
-**For writing the paper, start with [`reading_list_SBI_MBHB.md`](reading_list_SBI_MBHB.md)**. It has the top-10 papers to read, every MBHB analysis of LDC data by dataset, papers with methods similar to ours, and a citation checklist of all ML/SBI work on MBHBs.
+**For writing the paper, start with [`reading_list_SBI_MBHB.md`](reading_list_SBI_MBHB.md)**. It has:
+- the top-10 papers to read;
+- a summary of every analysis of the Radler (LDC1-1) MBHB data (Section 2);
+- MBHB analyses of the other LDC data sets;
+- papers with methods similar to ours;
+- a citation checklist of all ML/SBI work on MBHBs.
 
 ## Where to start for LDC1-1 (Radler) MBHB
+
+The complete list of analyses of the Radler MBHB data, with what each one analysed, is in Section 2 of the reading list.
 
 | Paper | Why it matters |
 |---|---|
 | [arXiv:2204.12142](https://arxiv.org/abs/2204.12142) — Baghi et al., *The LISA Data Challenges* | Overview of the LDC program and the Radler data sets |
-| [arXiv:2005.03610](https://arxiv.org/abs/2005.03610) — Cornish & Shuman, *Black Hole Hunting with LISA* | Analysis of the LDC1 MBHB data |
-| [arXiv:2111.01064](https://arxiv.org/abs/2111.01064) — Katz, *Fully automated end-to-end MBHB pipeline* | Search and parameter estimation on Radler MBHB data |
+| [arXiv:2005.03610](https://arxiv.org/abs/2005.03610) — Cornish & Shuman, *Black Hole Hunting with LISA* | Search and posterior of the Radler MBHB, full noisy data set |
+| [arXiv:2111.01064](https://arxiv.org/abs/2111.01064) — Katz, *Fully automated end-to-end MBHB pipeline* | Search and posteriors of the Radler MBHB, noisy and noiseless data |
+| [arXiv:2410.15542](https://arxiv.org/abs/2410.15542) — Jan et al., *Rapid inference of MBHBs for LISA* (RIFT) | Posterior of the Radler MBHB, noiseless data only |
+| [arXiv:2403.15318](https://arxiv.org/abs/2403.15318) — Strub et al., *Global analysis with GBs and MBHBs* | Radler MBHB signal re-injected into the LDC noise; point estimates with Fisher uncertainties |
+| Baker & Marsat, LDC1-1 submission (no paper; cite the LDC release) | The reference MCMC posterior of the Radler MBHB that our paper compares against |
 | [arXiv:1806.10734](https://arxiv.org/abs/1806.10734) — Marsat & Baker, *Fourier-domain modulations and delays* | The Fourier-domain LISA response of the kind used to simulate the Radler MBHB signal |
 | [arXiv:2003.00357](https://arxiv.org/abs/2003.00357) — Marsat et al., *Bayesian PE of BBHs with LISA* | MBHB posterior structure and sky/inclination degeneracies |
 | [arXiv:2005.01827](https://arxiv.org/abs/2005.01827) — Katz et al., *GPU-accelerated MBHB PE* (BBHx) | Fast MBHB likelihood and waveform code |

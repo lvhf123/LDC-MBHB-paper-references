@@ -103,6 +103,7 @@ Galactic binaries.
 
 | File | Year | Authors | Title |
 |---|---|---|---|
+| [PDF](other_LISA_sources/galactic_binaries/2308.12827_Lackeos2023_The_LISA_Data_Challenge_Radler_Analysis_and_Time_dependent_Ultra_compac.pdf) · [arXiv:2308.12827](https://arxiv.org/abs/2308.12827) | 2023 | Kristen Lackeos et al. | The LISA Data Challenge Radler analysis and time-dependent ultra-compact binary catalogues |
 | [PDF](other_LISA_sources/galactic_binaries/2609.17674_Demasi2026_Massively_parallel_transdimensional_sampling_LISA_galactic_binaries.pdf) · [arXiv:2609.17674](https://arxiv.org/abs/2609.17674) | 2026 | Gabriele Demasi et al. | Massively parallel transdimensional sampling with data assimilation: an application to LISA galactic binaries |
 
 ## `other_LISA_sources/stellar_origin_BBH/`
